@@ -41,11 +41,13 @@ h1 {
 
 .paragraphe_fin {
     text-align: center;
+    margin-bottom: 20px; /*fonctionne pas jsp pourquoi*/
 
 }
 
 .bordure {
     border: 4px solid #FFF0C3;
+    padding: 20px;
 }
 
 .button_principal {
@@ -76,6 +78,12 @@ h1 {
 .button {
     display: flex;
     justify-content: center;
+    margin-bottom: 40px ;
+}
+
+.bouttons {
+    display: flex;
+    justify-content: center; 
     gap: 30px;
-    margin-bottom: 100px;
+    margin-bottom: 100px;              
 }
