@@ -76,4 +76,6 @@ h1 {
 .button {
     display: flex;
     justify-content: center;
+    gap: 30px;
+    margin-bottom: 100px;
 }
