@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Kumar+One&family=Lexend+Mega:wght@300;400;600&display=swap');
 
 :root {
@@ -215,7 +214,13 @@ body {
     text-align: left;
     font-size: 0.68rem;
     color: var(--couleur-texte);
+    color: #f2efe9;
 }
+
+#texte_description a {
+    color : inherit;
+}
+
 
 .barre-navigation-bleue {
     background-color: var(--couleur-bleu);
