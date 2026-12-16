@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="page web de Cosmos">
+    <meta name="author" content="groupe 1">
+    <link href="troispages.css" rel="stylesheet">
+    <title>Cosmos - Aujourd'hui</title>
+</head>
+
+<body>
+
+    <header class="banniere">
+        <img id="image-principale" src="./images/fotoespacio.jpg" alt="Image astronomique du jour" />
+        <p class="legende-banniere">Image du 16/12/2026</p>
+    </header>
+
+    <main class="cadre-principal">
+
+        <div class="ligne-haut">
+            <span class="etoile-debut">✦</span>
+            <div class="trait-haut"></div>
+        </div>
+
+        <div class="contenu-borde">
+
+            <section class="section-haut">
+                <div class="infos-texte">
+                    <h1 id="titre-image">Titre Image</h1>
+                    <ul class="liste-infos">
+                        <li>Date : <span id="date-image">16/12/2026</span></li>
+                        <li>Image de demain : <span id="image-demain">À venir</span></li>
+                        <li>Auteurs/éditeurs : <span id="auteurs-image">NASA</span></li>
+                        <li>Réalisée pour : <span id="realise-pour">Cosmos</span></li>
+                    </ul>
+                </div>
+
+                <div class="miniature-droite">
+                    <img id="image-miniature" src="./images/fotoespacio.jpg" alt="" />
+                </div>
+            </section>
+
+            <div class="separateur-milieu">
+                <div class="trait-milieu"></div>
+                <span class="etoile-milieu">✦</span>
+            </div>
+
+            <section class="section-milieu">
+                <div class="colonne-gauche">
+                    <h2>Quelques informations</h2>
+                    <img id="image-bas" src="./images/fotoespacio.jpg" alt="Vue détaillée de la nébuleuse" />
+                </div>
+
+                <div class="colonne-droite">
+                    <a id="lien-telecharger" class="bouton-bleu" href="./images/fotoespacio.jpg" target="_blank" title="Télécharger l'image Nouvel onglet">Télécharger</a>
+                    <p id="texte-description">
+                        Ici s'affichera la description détaillée de l'image astronomique fournie par l'API de la NASA. Ce texte explique les phénomènes observés dans l'espace.
+                    </p>
+                </div>
+            </section>
+
+            <nav class="barre-navigation-bleue">
+                <a class="bouton-sombre" href="./veille.html">Hier</a>
+                <a class="bouton-sombre" href="./avantveille.html">Avant-hier</a>
+            </nav>
+
+        </div>
+
+        <div class="ligne-bas">
+            <div class="trait-bas"></div>
+            <span class="etoile-fin">✦</span>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
