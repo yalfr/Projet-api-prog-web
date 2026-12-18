@@ -1,16 +1,12 @@
-const baseUrl = 'https://science.nasa.gov/wp-json/wp/v2/apod-basic';
+const URL = 'https://science.nasa.gov/wp-json/wp/v2/apod-basic';
 
-function fetchData() {
-    fetch(baseUrl)
-        .then(response => {
-            if (!response.ok) {
-                throw new Error(`Erreur HTTP, statut : ${response.status}`);
-            }
-            return response.json();
-        })
+function recup_donnees() {
+    fetch(URL)
+        .then((response) => response.json())
         .then(data => {
 
-            const image = Array.isArray(data) ? data[0] : data;
+            const image = data[0];
+
             document.getElementById('image-principale').src = image.hdurl;
             document.getElementById('image-miniature').src = image.hdurl;
             document.getElementById('image-bas').src = image.hdurl;
@@ -20,11 +16,12 @@ function fetchData() {
 
             document.getElementById('texte-description').innerHTML = image.explanation;
 
-            document.getElementById('date-image').innerHTML = image.date;
+            document.getElementById('date-image').innerText = image.date;
             document.getElementById('legende-banniere').innerText = image.date;
 
-            document.getElementById('auteurs-image').innerHTML = image.credit;
+            document.getElementById('auteurs-image').innerText = image.credit;
 
+            console.log(image);
 
 
         })
@@ -33,4 +30,4 @@ function fetchData() {
         });
 }
 
-fetchData();
+recup_donnees();
