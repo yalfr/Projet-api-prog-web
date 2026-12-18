@@ -1,16 +1,12 @@
-const baseUrl = 'https://science.nasa.gov/wp-json/wp/v2/apod-basic';
+const URL = 'https://science.nasa.gov/wp-json/wp/v2/apod-basic';
 
-function fetchData() {
-    fetch(baseUrl)
-        .then(response => {
-            if (!response.ok) {
-                throw new Error(`Erreur HTTP, statut : ${response.status}`);
-            }
-            return response.json();
-        })
+function recup_donnees() {
+    fetch(URL)
+        .then((response) => response.json())
         .then(data => {
 
-            const image = Array.isArray(data) ? data[2] : data;
+            const image = data[2];
+
             document.getElementById('image-principale').src = image.hdurl;
             document.getElementById('image-miniature').src = image.hdurl;
             document.getElementById('image-bas').src = image.hdurl;
@@ -34,4 +30,4 @@ function fetchData() {
         });
 }
 
-fetchData();
+recup_donnees();
