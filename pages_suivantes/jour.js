@@ -5,21 +5,21 @@ function recup_donnees() {
         .then((response) => response.json())
         .then(data => {
 
-            const image = data[0];
+            const image = data[1];
 
             document.getElementById('image-principale').src = image.hdurl;
             document.getElementById('image-miniature').src = image.hdurl;
             document.getElementById('image-bas').src = image.hdurl;
             document.getElementById('lien-telecharger').href = image.url;
 
-            document.getElementById('titre-image').innerText = image.title;
+            document.getElementById('titre-image').innerHTML = image.title;
 
             document.getElementById('texte-description').innerHTML = image.explanation;
 
-            document.getElementById('date-image').innerText = image.date;
-            document.getElementById('legende-banniere').innerText = image.date;
+            document.getElementById('date-image').innerHTML = image.date;
+            document.getElementById('legende-banniere').innerHTML = image.date;
 
-            document.getElementById('auteurs-image').innerText = image.credit;
+            document.getElementById('auteurs-image').innerHTML = image.credit;
 
             console.log(image);
 
