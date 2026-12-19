@@ -14,7 +14,7 @@ body {
     padding: 0;
     background-color: var(--fond-principal);
     color: var(--couleur-texte);
-    font-family: "Lexend Mega", sans-serif;
+    font-family: "Lexend Mega", Arial, sans-serif;
 }
 
 .banniere {
@@ -91,7 +91,7 @@ body {
 }
 
 #titre-image {
-    font-family: "Kumar One", serif;
+    font-family: "Kumar One", Georgia, serif;
     font-size: 3.4rem;
     font-weight: 400;
     color: var(--couleur-bleu);
@@ -173,7 +173,7 @@ body {
 }
 
 .colonne-gauche h2 {
-    font-family: "Lexend Mega", sans-serif;
+    font-family: "Lexend Mega", Arial, sans-serif;
     font-size: 1.05rem;
     font-weight: 400;
     color: var(--couleur-texte);
@@ -197,7 +197,7 @@ body {
     display: inline-block;
     background-color: var(--couleur-bleu);
     color: #13151a;
-    font-family: "Lexend Mega", sans-serif;
+    font-family: "Lexend Mega", Arial, sans-serif;
     font-size: 0.9rem;
     font-weight: 400;
     text-decoration: none;
@@ -239,7 +239,7 @@ body {
     display: inline-block;
     background-color: var(--couleur-bouton-sombre);
     color: #ffffff;
-    font-family: "Kumar One", serif;
+    font-family: "Kumar One", Georgia, serif;
     font-size: 0.75rem;
     font-weight: 400;
     text-decoration: none;
