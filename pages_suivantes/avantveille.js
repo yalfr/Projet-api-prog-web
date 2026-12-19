@@ -5,7 +5,7 @@ function recup_donnees() {
         .then((response) => response.json())
         .then(data => {
 
-            const image = data[3];
+            const image = data[2];
 
             document.getElementById('image-principale').src = image.hdurl;
             document.getElementById('image-miniature').src = image.hdurl;
