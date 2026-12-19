@@ -85,6 +85,14 @@ h1 {
     left: -31px;
 }
 
+.etoile2 {
+    color: #FFF0C3;
+    position: absolute;
+    font-size: 80px;
+    top: 12px;
+    right: -33px;
+}
+
 .button_principal:hover {
     background-color: #407fd7;
     transform: translateY(-1px);
@@ -95,7 +103,7 @@ h1 {
     color: #FFF0C3;
 }
 
-.button {
+.button_p {
     display: flex;
     justify-content: center;
     width: 300px;             
