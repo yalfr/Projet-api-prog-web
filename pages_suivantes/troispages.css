@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumar+One&family=Lexend+Mega:wght@300;400;600&display=swap');
+
+:root {
+    --fond-principal: #13151a;
+    --couleur-texte: #f2efe9;
+    --couleur-beige: #ece0c8;
+    --couleur-bleu: #6b98d8;
+    --couleur-bleu-hover: #5380c2;
+    --couleur-bouton-sombre: #1b1d24;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--fond-principal);
+    color: var(--couleur-texte);
+    font-family: "Lexend Mega", Arial, sans-serif;
+}
+
+.banniere {
+    width: 100%;
+    text-align: right;
+}
+
+#image-principale {
+    width: 100%;
+    height: 36vh;
+    object-fit: cover;
+    display: block;
+}
+
+.legende-banniere {
+    font-size: 0.7rem;
+    color: var(--couleur-texte);
+    margin-top: 8px;
+    margin-right: 9%;
+    margin-bottom: 14px;
+}
+
+.cadre-principal {
+    width: 82%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.ligne-haut {
+    position: relative;
+    height: 36px;
+    border-top: 2px solid var(--couleur-beige);
+    border-left: 2px solid var(--couleur-beige);
+    border-right: 2px solid var(--couleur-beige);
+}
+
+.etoile-debut {
+    position: absolute;
+    top: -29px;
+    left: -29px;
+    width: 56px;
+    height: 56px;
+    font-size: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0 C51 44 56 49 100 50 C56 51 51 56 50 100 C49 56 44 51 0 50 C44 49 49 44 50 0 Z' fill='%23ece0c8'/%3E%3C/svg%3E");
+}
+
+.trait-haut {
+    display: none;
+}
+
+.contenu-borde {
+    border-left: 2px solid var(--couleur-beige);
+    padding-left: 28px;
+    padding-top: 0;
+    padding-bottom: 20px;
+    margin-top: -14px;
+}
+
+.section-haut {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.infos-texte {
+    width: 44%;
+    position: relative;
+    z-index: 2;
+}
+
+#titre-image {
+    font-family: "Kumar One", Georgia, serif;
+    font-size: 3.4rem;
+    font-weight: 400;
+    color: var(--couleur-bleu);
+    margin-top: 0;
+    margin-bottom: 25px;
+    margin-right: -135px;
+    position: relative;
+    text-shadow: 5px 5px 0px #090a0d;
+}
+
+#titre-image a {
+    color: #f2efe9 ;
+}
+
+.liste-infos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.liste-infos li {
+    margin-bottom: 26px;
+    font-size: 0.72rem;
+    color: var(--couleur-beige);
+}
+
+.liste-infos li span {
+    color: var(--couleur-texte);
+}
+
+.miniature-droite {
+    width: 56%;
+    position: relative;
+    z-index: 1;
+}
+
+#image-miniature {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    display: block;
+}
+
+.separateur-milieu {
+    position: relative;
+    width: calc(44% + 28px);
+    margin-left: -28px;
+    margin-top: 22px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--couleur-beige);
+}
+
+.trait-milieu {
+    display: none;
+}
+
+.etoile-milieu {
+    position: absolute;
+    top: -31px;
+    right: -32px;
+    width: 64px;
+    height: 64px;
+    font-size: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0 C51 44 56 49 100 50 C56 51 51 56 50 100 C49 56 44 51 0 50 C44 49 49 44 50 0 Z' fill='%23ece0c8'/%3E%3C/svg%3E");
+}
+
+.section-milieu {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-right: 18px;
+}
+
+.colonne-gauche {
+    width: 47%;
+}
+
+.colonne-gauche h2 {
+    font-family: "Lexend Mega", Arial, sans-serif;
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: var(--couleur-texte);
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+#image-bas {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    display: block;
+}
+
+.colonne-droite {
+    width: 48%;
+    text-align: center;
+}
+
+.bouton-bleu {
+    display: inline-block;
+    background-color: var(--couleur-bleu);
+    color: #13151a;
+    font-family: "Lexend Mega", Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 9px 26px;
+    border-radius: 7px;
+    margin-top: 42px;
+    margin-bottom: 24px;
+}
+
+.bouton-bleu:hover {
+    background-color: var(--couleur-bleu-hover);
+    color: #ffffff;
+}
+
+#texte-description {
+    margin: 0;
+    line-height: 1.65;
+    text-align: left;
+    font-size: 0.68rem;
+    color: var(--couleur-texte);
+    color: #f2efe9;
+}
+
+
+
+.barre-navigation-bleue {
+    background-color: var(--couleur-bleu);
+    padding: 10px 20px;
+    margin-top: 32px;
+    margin-right: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.bouton-sombre {
+    display: inline-block;
+    background-color: var(--couleur-bouton-sombre);
+    color: #ffffff;
+    font-family: "Kumar One", Georgia, serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 6px 28px;
+    border-radius: 7px;
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.bouton-sombre:hover {
+    background-color: #2f3340;
+}
+
+.ligne-bas {
+    position: relative;
+    height: 535px;
+    border-left: 2px solid var(--couleur-beige);
+    border-bottom: 2px solid var(--couleur-beige);
+    border-right: 2px solid var(--couleur-beige);
+    margin-top: -512px;
+    pointer-events: none;
+}
+
+.trait-bas {
+    display: none;
+}
+
+.etoile-fin {
+    position: absolute;
+    bottom: -29px;
+    right: -29px;
+    width: 56px;
+    height: 56px;
+    font-size: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0 C51 44 56 49 100 50 C56 51 51 56 50 100 C49 56 44 51 0 50 C44 49 49 44 50 0 Z' fill='%23ece0c8'/%3E%3C/svg%3E");
+}
+
+@media screen and (max-width: 800px) {
+    .cadre-principal {
+        width: 90%;
+    }
+
+    .section-haut,
+    .section-milieu {
+        flex-direction: column;
+    }
+
+    .infos-texte,
+    .miniature-droite,
+    .colonne-gauche,
+    .colonne-droite {
+        width: 100%;
+    }
+
+    #titre-image {
+        font-size: 2.2rem;
+        margin-right: 0;
+    }
+
+    .separateur-milieu {
+        width: 85%;
+    }
+
+    #image-bas {
+        height: 300px;
+    }
+
+    .bouton-bleu {
+        margin-top: 20px;
+    }
+}
+
+#texte-description a{
+    color : #f2efe9;
+}
+#auteurs-image a{
+    color : #f2efe9;
+}

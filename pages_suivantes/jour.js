@@ -12,14 +12,14 @@ function recup_donnees() {
             document.getElementById('image-bas').src = image.hdurl;
             document.getElementById('lien-telecharger').href = image.url;
 
-            document.getElementById('titre-image').innerText = image.title;
+            document.getElementById('titre-image').innerHTML = image.title;
 
             document.getElementById('texte-description').innerHTML = image.explanation;
 
-            document.getElementById('date-image').innerText = image.date;
-            document.getElementById('legende-banniere').innerText = image.date;
+            document.getElementById('date-image').innerHTML = image.date;
+            document.getElementById('legende-banniere').innerHTML = image.date;
 
-            document.getElementById('auteurs-image').innerText = image.credit;
+            document.getElementById('auteurs-image').innerHTML = image.credit;
 
             console.log(image);
 

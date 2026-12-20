@@ -77,21 +77,20 @@ h1 {
 
 }
 
-.cadre_deco {
-    position: absolute;
-    border: 2px solid #FFF0C3;
-    height: 70px;
-    width: 300px;
-    top: 7px;
-    left: -7px;
-}
-
 .etoile1 {
     color: #FFF0C3;
     position: absolute;
     font-size: 80px;
-    top: -50px;
-    left: -39px;
+    top: -58px;
+    left: -31px;
+}
+
+.etoile2 {
+    color: #FFF0C3;
+    position: absolute;
+    font-size: 80px;
+    top: 12px;
+    right: -33px;
 }
 
 .button_principal:hover {
@@ -104,7 +103,7 @@ h1 {
     color: #FFF0C3;
 }
 
-.button {
+.button_p {
     display: flex;
     justify-content: center;
     width: 300px;             
@@ -154,3 +153,4 @@ h1 {
     flex-direction: column;
     gap: 45px;
 }
+
